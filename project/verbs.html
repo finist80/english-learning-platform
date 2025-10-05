@@ -1,0 +1,120 @@
+<!-- Flashcard Container -->
+<div id="flashcard-container">
+    <div id="flashcard" class="card">
+      <div class="inner">
+        <div class="front"></div>
+        <div class="back"></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="flipBtn">Show Forms</button>
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+  
+  <style>
+    #flashcard-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .card {
+        /* make card half the viewport width & height */
+        width: 50vw;
+        height: 50vh;
+        perspective: 1000px;
+    }
+
+    .card .inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d;
+        transition: transform 0.6s;
+    }
+  
+    .card.flipped .inner {
+      transform: rotateY(180deg);
+    }
+  
+    .card .front,
+    .card .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      display: flex;    
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      box-sizing: border-box;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      font-size: 4rem;
+      background: #fff;
+    }
+  
+    .card .back {
+      transform: rotateY(180deg);
+      background: #f9fafb;
+    }
+  
+    .controls button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      margin: 0 0.5rem;
+      cursor: pointer;
+    }
+  </style>
+  
+  <script type="module">
+    import { cards } from './data/verbs/verbs1.js';
+        // 1. Shuffle helper
+    function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+    }
+
+    // 2. Shuffle the imported cards once
+    shuffle(cards);
+  
+    let currentIndex = 0;
+    const cardEl  = document.getElementById('flashcard');
+    const frontEl = cardEl.querySelector('.front');
+    const backEl  = cardEl.querySelector('.back');
+    const flipBtn = document.getElementById('flipBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+  
+    function showCard(i) {
+      const { present, past, participle } = cards[i];
+      frontEl.textContent = present;
+      backEl.textContent  = `${past}, ${participle}`;
+      cardEl.classList.remove('flipped');
+    }
+  
+    flipBtn.addEventListener('click', () => {
+      cardEl.classList.toggle('flipped');
+    });
+  
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+      showCard(currentIndex);
+    });
+  
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % cards.length;
+      showCard(currentIndex);
+    });
+  
+    // Initialize first card
+    showCard(currentIndex);
+  </script>
+
+
+  

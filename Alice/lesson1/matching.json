@@ -1,0 +1,70 @@
+{
+  "title": "Word Matching",
+  "subtitle": "Choose the Correct Definition",
+  "type": "matching",
+  "content": {
+    "instructions": "For each word, select the correct definition from the three choices.",
+    "words": [
+      {
+        "word": "expensive 💰",
+        "correct": "costs a lot of money",
+        "distractors": ["push through a tight space", "wanting to know about something"]
+      },
+      {
+        "word": "squeeze 🤏",
+        "correct": "push through a tight space",
+        "distractors": ["costs a lot of money", "tastes really good"]
+      },
+      {
+        "word": "curious 🤔",
+        "correct": "wanting to know about something",
+        "distractors": ["looks very good and fashionable", "push through a tight space"]
+      },
+      {
+        "word": "delicious 😋",
+        "correct": "tastes really good",
+        "distractors": ["very popular right now", "take quickly"]
+      },
+      {
+        "word": "stylish 👗",
+        "correct": "looks very good and fashionable",
+        "distractors": ["look around casually", "wonderful and surprising"]
+      },
+      {
+        "word": "trendy 🕶️",
+        "correct": "very popular right now",
+        "distractors": ["one of a kind, special", "not afraid to try something"]
+      },
+      {
+        "word": "grab ✋",
+        "correct": "take quickly",
+        "distractors": ["not common, hard to find", "try new things"]
+      },
+      {
+        "word": "browse 🛍️",
+        "correct": "look around casually",
+        "distractors": ["showing your feelings or ideas", "from an old time period"]
+      },
+      {
+        "word": "amazing 🌟",
+        "correct": "wonderful and surprising",
+        "distractors": ["hard to believe, fantastic", "a very long time"]
+      },
+      {
+        "word": "unique 🦄",
+        "correct": "one of a kind, special",
+        "distractors": ["an exciting experience", "many people together"]
+      },
+      {
+        "word": "brave 🦁",
+        "correct": "not afraid to try something",
+        "distractors": ["famous person's signature", "a famous person"]
+      },
+      {
+        "word": "rare 🔍",
+        "correct": "not common, hard to find",
+        "distractors": ["bright and confident", "searching for something"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "lesson1",
+  "title": "Lesson 1",
+  "subtitle": "Shopping Mall Adventure",
+  "description": "Learn vocabulary and practice conversations about shopping",
+  "exercises": [
+    {
+      "id": "dialog",
+      "title": "1. Reading the Dialog",
+      "description": "Read the conversation between Ruslan and Alisa at the shopping mall",
+      "type": "dialog",
+      "file": "dialog.json"
+    },
+    {
+      "id": "vocabulary",
+      "title": "2. Vocabulary Learning",
+      "description": "Learn new words and their meanings from the dialog",
+      "type": "vocabulary",
+      "file": "vocabulary.json"
+    },
+    {
+      "id": "matching",
+      "title": "3. Word Matching",
+      "description": "Choose the correct definition for each word",
+      "type": "matching",
+      "file": "matching.json"
+    },
+    {
+      "id": "fill-blanks",
+      "title": "4. Fill in the Blanks",
+      "description": "Complete sentences using the vocabulary words",
+      "type": "fill-blanks",
+      "file": "fill-blanks.json"
+    },
+    {
+      "id": "sentence-building",
+      "title": "5. Sentence Building",
+      "description": "Build complete sentences using the vocabulary words",
+      "type": "sentence-building",
+      "file": "sentence-building.json"
+    },
+    {
+      "id": "emoji-quiz",
+      "title": "6. Emoji Quiz",
+      "description": "Guess the vocabulary word from its emoji",
+      "type": "emoji-quiz",
+      "file": "emoji-quiz.json"
+    }
+  ]
+}

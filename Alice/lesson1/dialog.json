@@ -1,0 +1,101 @@
+{
+  "title": "Reading the Dialog",
+  "subtitle": "Shopping Mall Adventure",
+  "type": "dialog",
+  "content": {
+    "dialog": [
+      {
+        "speaker": "Ruslan",
+        "text": "Hi Alisa! I'm so excited! Let's go shopping at the new mall!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Great! I want to buy some trendy clothes for school."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "First, let's check out the shoe store. I need new sneakers."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Look at those colorful boots in the window! They're so stylish!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Wow, they're beautiful! But they look expensive. Let's compare prices."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Good idea. Oh, I'm getting hungry. Can we grab some snacks?"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Sure! There's a food court upstairs. I smell delicious pizza!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Perfect! After eating, let's browse the bookstore. I love reading magazines."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Wait, look at that huge crowd over there! What's happening?"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Oh wow! There's a celebrity signing autographs at the music store!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Really? Let's squeeze through and see! I'm so curious about who it is."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "I can't believe it! It's that famous singer from the popular band!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "This is incredible! Should we wait in line? It might take forever though."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Let's try! While we wait, we can chat and people-watch."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Good idea! Look at that girl's outfit - it's so unique and fashionable."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "I agree! I wish I was brave enough to wear something so bold."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "You should experiment with your style! Fashion is about expressing yourself."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "You're right! After this, let's visit that boutique with the vintage clothes."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Absolutely! I love hunting for rare and unusual pieces."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "This mall is amazing! I could spend the whole weekend here."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Me too! Shopping with friends is the best!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Next time, let's invite Sarah and Jessica too. The more friends, the more fun!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Perfect idea! We could make it a whole day adventure with lunch and movies!"
+      }
+    ]
+  }
+}

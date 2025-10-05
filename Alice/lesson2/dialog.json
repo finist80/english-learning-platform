@@ -1,0 +1,97 @@
+{
+  "title": "Reading the Dialog",
+  "subtitle": "At the Amusement Park",
+  "type": "dialog",
+  "content": {
+    "dialog": [
+      {
+        "speaker": "Ruslan",
+        "text": "Look! We're finally entering the amusement park! I'm feeling so excited!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Me too! Everyone is laughing and having fun. What should we try first?"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "I'm thinking about the roller coaster. Look, people are screaming on it right now!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "That looks terrifying! I'm shaking just watching it. Maybe something gentler?"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Okay! How about the carousel? Those horses are spinning slowly and beautifully."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Perfect! Oh wait, I'm noticing a huge line. People are waiting for at least 30 minutes."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Let's skip it then. Look over there! Kids are throwing balls at the carnival games."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "That's entertaining! I'm hoping to win a giant teddy bear. Let me try!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Go for it! I'm cheering for you! You're aiming really well!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Yes! I'm winning! The worker is handing me a prize right now!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Awesome! I'm getting thirsty from all this walking. Should we grab drinks?"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Good idea! That vendor is selling cold lemonade. I'm craving something sweet and refreshing."
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Me too! While we're resting, let's plan what we're doing next."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "I'm suggesting the haunted house. Everyone is screaming inside - it sounds thrilling!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "You're kidding, right? I'm avoiding scary rides. They're giving me nightmares!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Come on! Don't be scared. We're exploring it together. I'm promising to hold your hand!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Okay, okay! But after that, we're riding the Ferris wheel. It's relaxing and the view is stunning."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Deal! The sun is setting now - the sky is turning orange and pink. So romantic!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "This day is becoming the best adventure ever! I'm loving every moment."
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Me too! We're creating amazing memories together. Let's take a selfie!"
+      },
+      {
+        "speaker": "Ruslan",
+        "text": "Perfect idea! Say cheese! I'm posting this picture online right now!"
+      },
+      {
+        "speaker": "Alisa",
+        "text": "Great! Next time, we're inviting more friends. The more people, the more memories!"
+      }
+    ]
+  }
+}

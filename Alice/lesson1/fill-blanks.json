@@ -1,0 +1,106 @@
+{
+  "title": "Fill in the Blanks",
+  "subtitle": "Complete the Sentences",
+  "type": "fill-blanks",
+  "content": {
+    "instructions": "Fill in the blanks with the correct vocabulary words.",
+    "sentences": [
+      {
+        "sentence": "This designer dress is too _______ for me!",
+        "answer": "expensive"
+      },
+      {
+        "sentence": "Let's _______ through this crowd!",
+        "answer": "squeeze"
+      },
+      {
+        "sentence": "I'm so _______ about what's in that store!",
+        "answer": "curious"
+      },
+      {
+        "sentence": "That pizza smells absolutely _______!",
+        "answer": "delicious"
+      },
+      {
+        "sentence": "Her outfit is so _______ and fashionable!",
+        "answer": "stylish"
+      },
+      {
+        "sentence": "These sneakers are really _______ right now!",
+        "answer": "trendy"
+      },
+      {
+        "sentence": "Let's _______ some snacks before the movie!",
+        "answer": "grab"
+      },
+      {
+        "sentence": "I love to _______ in bookstores on weekends!",
+        "answer": "browse"
+      },
+      {
+        "sentence": "What an _______ shopping adventure we had!",
+        "answer": "amazing"
+      },
+      {
+        "sentence": "That vintage jacket is so _______ - I've never seen anything like it!",
+        "answer": "unique"
+      },
+      {
+        "sentence": "She's so _______ to wear such a bold color!",
+        "answer": "brave"
+      },
+      {
+        "sentence": "This boutique has such _______ and unusual clothes!",
+        "answer": "rare"
+      },
+      {
+        "sentence": "I want to _______ with different styles this year!",
+        "answer": "experiment"
+      },
+      {
+        "sentence": "Fashion is a great way of _______ yourself!",
+        "answer": "expressing"
+      },
+      {
+        "sentence": "That _______ store has clothes from the 1980s!",
+        "answer": "vintage"
+      },
+      {
+        "sentence": "The concert was _______! I can't believe we saw them live!",
+        "answer": "incredible"
+      },
+      {
+        "sentence": "I could shop in this mall _______ - it's so big!",
+        "answer": "forever"
+      },
+      {
+        "sentence": "Going on a shopping _______ with friends is so fun!",
+        "answer": "adventure"
+      },
+      {
+        "sentence": "There's such a big _______ at the celebrity meet-and-greet!",
+        "answer": "crowd"
+      },
+      {
+        "sentence": "I got three _______ from my favorite singer!",
+        "answer": "autographs"
+      },
+      {
+        "sentence": "That actress is a famous _______ from Hollywood!",
+        "answer": "celebrity"
+      },
+      {
+        "sentence": "This dress is so _______ - I love the bright colors!",
+        "answer": "bold"
+      },
+      {
+        "sentence": "Let's go _______ for vintage treasures at the thrift store!",
+        "answer": "hunting"
+      },
+      {
+        "sentence": "We should _______ the prices at different stores first!",
+        "answer": "compare"
+      }
+    ]
+  }
+}

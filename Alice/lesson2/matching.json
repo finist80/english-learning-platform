@@ -1,0 +1,170 @@
+{
+  "title": "Word Matching",
+  "subtitle": "Match Each Word to Its Meaning",
+  "type": "matching",
+  "content": {
+    "instructions": "For each word, read the three definitions and choose the best match.",
+    "words": [
+      {
+        "word": "enter 🚪",
+        "correct": "to go into a place",
+        "distractors": ["to discover new places", "to stay away from"]
+      },
+      {
+        "word": "feel 💓",
+        "correct": "to experience an emotion",
+        "distractors": ["to shout loudly", "to give an idea"]
+      },
+      {
+        "word": "scream 😱",
+        "correct": "to shout loudly",
+        "distractors": ["to move because of fear or cold", "to wish for something"]
+      },
+      {
+        "word": "terrify 👻",
+        "correct": "to make someone feel very scared",
+        "distractors": ["to become calm and peaceful", "to provide fun and interest"]
+      },
+      {
+        "word": "shake 🥶",
+        "correct": "to move because of fear or cold",
+        "distractors": ["to go down, like the sun", "to put online"]
+      },
+      {
+        "word": "gentle 🌸",
+        "correct": "soft and calm",
+        "distractors": ["needing water or drinks", "to excite and scare"]
+      },
+      {
+        "word": "spin 🔄",
+        "correct": "to turn around quickly",
+        "distractors": ["to toss something through the air", "to give something to someone"]
+      },
+      {
+        "word": "notice 👀",
+        "correct": "to see or become aware of",
+        "distractors": ["to want something very much", "to amaze with extreme beauty"]
+      },
+      {
+        "word": "throw 🥎",
+        "correct": "to toss something through the air",
+        "distractors": ["to turn around quickly", "to make you feel better and cool"]
+      },
+      {
+        "word": "entertain 🎉",
+        "correct": "to provide fun and interest",
+        "distractors": ["to shout support", "to say you will do something"]
+      },
+      {
+        "word": "hope 🌈",
+        "correct": "to wish for something",
+        "distractors": ["to give something to someone", "to go into a place"]
+      },
+      {
+        "word": "cheer 📣",
+        "correct": "to shout support",
+        "distractors": ["to become calm and peaceful", "to point at a target"]
+      },
+      {
+        "word": "aim 🎯",
+        "correct": "to point at a target",
+        "distractors": ["to provide fun and interest", "to shout loudly"]
+      },
+      {
+        "word": "win 🏆",
+        "correct": "to get first place or a prize",
+        "distractors": ["to stay away from", "to shout support"]
+      },
+      {
+        "word": "hand 🤝",
+        "correct": "to give something to someone",
+        "distractors": ["to wish for something", "to take a break"]
+      },
+      {
+        "word": "thirsty 🥤",
+        "correct": "needing water or drinks",
+        "distractors": ["to give an idea", "soft and calm"]
+      },
+      {
+        "word": "vendor 🛒",
+        "correct": "a person who sells things",
+        "distractors": ["things you remember", "to make something new"]
+      },
+      {
+        "word": "crave 😋",
+        "correct": "to want something very much",
+        "distractors": ["to put online", "to go down, like the sun"]
+      },
+      {
+        "word": "refresh 💧",
+        "correct": "to make you feel better and cool",
+        "distractors": ["to toss something through the air", "to shout support"]
+      },
+      {
+        "word": "rest 😌",
+        "correct": "to take a break",
+        "distractors": ["to turn around quickly", "to want something very much"]
+      },
+      {
+        "word": "suggest 💡",
+        "correct": "to give an idea",
+        "distractors": ["to experience an emotion", "to provide fun and interest"]
+      },
+      {
+        "word": "thrill 🎢",
+        "correct": "to excite and scare",
+        "distractors": ["to become calm and peaceful", "to make something new"]
+      },
+      {
+        "word": "avoid 🚫",
+        "correct": "to stay away from",
+        "distractors": ["to discover new places", "to give something to someone"]
+      },
+      {
+        "word": "explore 🧭",
+        "correct": "to discover new places",
+        "distractors": ["to wish for something", "soft and calm"]
+      },
+      {
+        "word": "promise 🤞",
+        "correct": "to say you will do something",
+        "distractors": ["to go down, like the sun", "to excite and scare"]
+      },
+      {
+        "word": "relax 🧘",
+        "correct": "to become calm and peaceful",
+        "distractors": ["to shout support", "to experience an emotion"]
+      },
+      {
+        "word": "stun 🌟",
+        "correct": "to amaze with extreme beauty",
+        "distractors": ["to give an idea", "to put online"]
+      },
+      {
+        "word": "set 🌅",
+        "correct": "to go down, like the sun",
+        "distractors": ["to amaze with extreme beauty", "to make you feel better and cool"]
+      },
+      {
+        "word": "romantic 💘",
+        "correct": "about love and feelings",
+        "distractors": ["needing water or drinks", "to give something to someone"]
+      },
+      {
+        "word": "create 🛠️",
+        "correct": "to make something new",
+        "distractors": ["to stay away from", "to want something very much"]
+      },
+      {
+        "word": "memories 📸",
+        "correct": "things you remember",
+        "distractors": ["a person who sells things", "to take a break"]
+      },
+      {
+        "word": "post 📲",
+        "correct": "to put online",
+        "distractors": ["to go into a place", "to provide fun and interest"]
+      }
+    ]
+  }
+}

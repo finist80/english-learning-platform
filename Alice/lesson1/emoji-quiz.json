@@ -1,0 +1,82 @@
+{
+  "title": "Emoji Quiz",
+  "subtitle": "Guess the Word from the Emoji",
+  "type": "emoji-quiz",
+  "content": {
+    "instructions": "Look at the emoji and try to guess the vocabulary word. Click 'Show Answer' to reveal the word, then use the navigation buttons to continue.",
+    "questions": [
+      {
+        "emoji": "💰",
+        "word": "expensive",
+        "definition": "costs a lot of money",
+        "hint": "Think about something that costs a lot of money"
+      },
+      {
+        "emoji": "🤏",
+        "word": "squeeze",
+        "definition": "push through a tight space",
+        "hint": "Think about pushing through a tight space"
+      },
+      {
+        "emoji": "🤔",
+        "word": "curious",
+        "definition": "wanting to know about something",
+        "hint": "Think about wanting to know more about something"
+      },
+      {
+        "emoji": "😋",
+        "word": "delicious",
+        "definition": "tastes really good",
+        "hint": "Think about something that tastes really good"
+      },
+      {
+        "emoji": "👗",
+        "word": "stylish",
+        "definition": "looks very good and fashionable",
+        "hint": "Think about something that looks fashionable"
+      },
+      {
+        "emoji": "🕶️",
+        "word": "trendy",
+        "definition": "very popular right now",
+        "hint": "Think about something that's popular at the moment"
+      },
+      {
+        "emoji": "✋",
+        "word": "grab",
+        "definition": "take quickly",
+        "hint": "Think about taking something quickly"
+      },
+      {
+        "emoji": "🛍️",
+        "word": "browse",
+        "definition": "look around casually",
+        "hint": "Think about looking around casually"
+      },
+      {
+        "emoji": "🌟",
+        "word": "amazing",
+        "definition": "wonderful and surprising",
+        "hint": "Think about something wonderful and surprising"
+      },
+      {
+        "emoji": "🦄",
+        "word": "unique",
+        "definition": "one of a kind, special",
+        "hint": "Think about something one of a kind"
+      },
+      {
+        "emoji": "🦁",
+        "word": "brave",
+        "definition": "not afraid to try something",
+        "hint": "Think about not being afraid to try something"
+      },
+      {
+        "emoji": "🔍",
+        "word": "rare",
+        "definition": "not common, hard to find",
+        "hint": "Think about something not common or hard to find"
+      }
+    ]
+  }
+}

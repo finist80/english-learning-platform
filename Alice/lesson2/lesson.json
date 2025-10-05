@@ -1,0 +1,43 @@
+{
+  "id": "lesson2",
+  "title": "Lesson 2",
+  "subtitle": "At the Amusement Park",
+  "description": "Learn vocabulary and practice conversations about amusement park",
+  "exercises": [
+    {
+      "id": "dialog",
+      "title": "1. Reading the Dialog",
+      "description": "Read the conversation between Ruslan and Alisa at the amusement park",
+      "type": "dialog",
+      "file": "dialog.json"
+    },
+    {
+      "id": "vocabulary",
+      "title": "2. Vocabulary Learning",
+      "description": "Learn new words and their meanings from the dialog",
+      "type": "vocabulary",
+      "file": "vocabulary.json"
+    },
+    {
+      "id": "matching",
+      "title": "3. Word Matching",
+      "description": "Match words with their correct definitions",
+      "type": "matching",
+      "file": "matching.json"
+    },
+    {
+      "id": "fill-blanks",
+      "title": "4. Fill in the Blanks",
+      "description": "Complete sentences using the vocabulary words",
+      "type": "fill-blanks",
+      "file": "fill-blanks.json"
+    },
+    {
+      "id": "emoji-quiz",
+      "title": "5. Emoji Quiz",
+      "description": "Guess the amusement park vocabulary word from its emoji",
+      "type": "emoji-quiz",
+      "file": "emoji-quiz.json"
+    }
+  ]
+}

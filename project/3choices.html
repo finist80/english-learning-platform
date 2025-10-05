@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word Quiz</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+      gap: 1.5rem;
+    }
+    #wordDisplay {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      padding-bottom: 2rem;
+    }
+    #optionsContainer {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding-bottom: 2rem;
+    }
+    .option-btn {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+      border: 2px solid #666;
+      border-radius: 4px;
+      background: #fafafa;
+    }
+    .controls {
+      display: flex;
+      gap: 1rem;
+    }
+    .controls button {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    #scoreDisplay {
+      font-size: 1.2rem;
+      padding-bottom: 2rem;
+      font-weight: bold;
+      text-align: center;
+      color: #333;
+    }
+    #incorrectList {
+      margin-top: 1rem;
+      text-align: left;
+    }
+    #incorrectList ul {
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="quiz-container">
+    <div id="wordDisplay">…</div>
+    <div id="optionsContainer"></div>
+    <div id="scoreDisplay">Score: 0</div>
+    <div class="controls">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+      <button id="resetBtn">Reset Score</button>
+      <button id="checkBtn">Check Incorrect</button>
+    </div>
+    <div id="incorrectList"><em>No incorrect answers yet!</em></div>
+  </div>
+
+  <!-- load your data first -->
+  <script src="data/three_choices/chapter4-5.js"></script>
+
+  <!-- quiz logic with incorrect-tracking and “Check Incorrect” -->
+  <script>
+    // Fisher–Yates shuffle
+    function shuffleArray(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    // shuffle deck once
+    const quizzes = shuffleArray(window.quizData);
+
+    let currentIndex     = 0;
+    let score            = 0;
+    const incorrectWords = new Set();
+
+    const wordDisplay      = document.getElementById('wordDisplay');
+    const optionsContainer = document.getElementById('optionsContainer');
+    const scoreDisplay     = document.getElementById('scoreDisplay');
+    const prevBtn          = document.getElementById('prevBtn');
+    const nextBtn          = document.getElementById('nextBtn');
+    const resetBtn         = document.getElementById('resetBtn');
+    const checkBtn         = document.getElementById('checkBtn');
+    const incorrectListDiv = document.getElementById('incorrectList');
+
+    function updateScore() {
+      scoreDisplay.textContent = `Score: ${score}`;
+    }
+
+    function renderIncorrectList() {
+      if (incorrectWords.size === 0) {
+        incorrectListDiv.innerHTML = '<em>No incorrect answers yet!</em>';
+        return;
+      }
+      const items = Array.from(incorrectWords)
+        .map(w => `<li>${w}</li>`)
+        .join('');
+      incorrectListDiv.innerHTML = `
+        <strong>Incorrectly Answered Words:</strong>
+        <ul>${items}</ul>
+      `;
+    }
+
+    function loadCard(i) {
+      const { word, options, answer } = quizzes[i];
+      wordDisplay.textContent = word;
+
+      // shuffle choices each time
+      const shuffledOpts = shuffleArray(options);
+      optionsContainer.innerHTML = '';
+
+      shuffledOpts.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.textContent = opt;
+        btn.className   = 'option-btn';
+        btn.onclick     = () => {
+          if (btn.disabled) return;
+
+          if (opt === answer) {
+            score += 1;
+            btn.style.background = 'lightgreen';
+          } else {
+            score -= 3;
+            btn.style.background = 'lightcoral';
+            incorrectWords.add(word);
+            // highlight correct
+            Array.from(optionsContainer.children)
+              .find(b => b.textContent === answer)
+              .style.background = 'lightgreen';
+          }
+          updateScore();
+          Array.from(optionsContainer.children)
+            .forEach(b => b.disabled = true);
+        };
+        optionsContainer.appendChild(btn);
+      });
+
+      // reset any button states/styles
+      Array.from(optionsContainer.children).forEach(b => {
+        b.disabled = false;
+        b.style.background = '';
+      });
+
+      // clear the incorrect list display until “Check Incorrect”
+      incorrectListDiv.innerHTML = '';
+    }
+
+    prevBtn.onclick = () => {
+      currentIndex = (currentIndex - 1 + quizzes.length) % quizzes.length;
+      loadCard(currentIndex);
+    };
+    nextBtn.onclick = () => {
+      currentIndex = (currentIndex + 1) % quizzes.length;
+      loadCard(currentIndex);
+    };
+    resetBtn.onclick = () => {
+      score = 0;
+      incorrectWords.clear();
+      updateScore();
+      incorrectListDiv.innerHTML = '<em>No incorrect answers yet!</em>';
+    };
+    checkBtn.onclick = () => {
+      renderIncorrectList();
+    };
+
+    // initialize
+    updateScore();
+    loadCard(currentIndex);
+  </script>
+</body>
+</html>

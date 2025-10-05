@@ -1,0 +1,90 @@
+{
+  "title": "Sentence Building",
+  "subtitle": "Build Complete Sentences",
+  "type": "sentence-building",
+  "content": {
+    "instructions": "Drag and drop the words to create meaningful sentences. Use the vocabulary words correctly in context.",
+    "sentences": [
+      {
+        "id": 1,
+        "targetWord": "expensive",
+        "sentenceParts": ["The", "designer", "handbag", "was", "too", "EXPENSIVE", "for", "her", "budget"],
+        "wordBank": ["designer", "EXPENSIVE", "budget", "handbag", "was", "too", "The", "for", "her"],
+        "correctOrder": ["The", "designer", "handbag", "was", "too", "EXPENSIVE", "for", "her", "budget"],
+        "hint": "Think about something that costs a lot of money"
+      },
+      {
+        "id": 2,
+        "targetWord": "squeeze",
+        "sentenceParts": ["We", "had", "to", "SQUEEZE", "through", "the", "narrow", "doorway"],
+        "wordBank": ["had", "doorway", "SQUEEZE", "narrow", "We", "through", "to", "the"],
+        "correctOrder": ["We", "had", "to", "SQUEEZE", "through", "the", "narrow", "doorway"],
+        "hint": "Think about pushing through a tight space"
+      },
+      {
+        "id": 3,
+        "targetWord": "curious",
+        "sentenceParts": ["The", "students", "were", "CURIOUS", "about", "the", "science", "experiment"],
+        "wordBank": ["students", "science", "CURIOUS", "The", "experiment", "about", "were", "the"],
+        "correctOrder": ["The", "students", "were", "CURIOUS", "about", "the", "science", "experiment"],
+        "hint": "Think about wanting to know more about something"
+      },
+      {
+        "id": 4,
+        "targetWord": "delicious",
+        "sentenceParts": ["The", "chocolate", "cake", "tasted", "absolutely", "DELICIOUS"],
+        "wordBank": ["chocolate", "DELICIOUS", "tasted", "The", "absolutely", "cake"],
+        "correctOrder": ["The", "chocolate", "cake", "tasted", "absolutely", "DELICIOUS"],
+        "hint": "Think about something that tastes really good"
+      },
+      {
+        "id": 5,
+        "targetWord": "stylish",
+        "sentenceParts": ["She", "wore", "a", "very", "STYLISH", "outfit", "to", "the", "party"],
+        "wordBank": ["wore", "party", "STYLISH", "She", "outfit", "very", "a", "the", "to"],
+        "correctOrder": ["She", "wore", "a", "very", "STYLISH", "outfit", "to", "the", "party"],
+        "hint": "Think about something that looks fashionable"
+      },
+      {
+        "id": 6,
+        "targetWord": "trendy",
+        "sentenceParts": ["These", "sneakers", "are", "really", "TRENDY", "right", "now"],
+        "wordBank": ["sneakers", "now", "TRENDY", "These", "right", "are", "really"],
+        "correctOrder": ["These", "sneakers", "are", "really", "TRENDY", "right", "now"],
+        "hint": "Think about something that's popular at the moment"
+      },
+      {
+        "id": 7,
+        "targetWord": "grab",
+        "sentenceParts": ["Let's", "GRAB", "some", "snacks", "before", "the", "movie", "starts"],
+        "wordBank": ["snacks", "movie", "GRAB", "Let's", "starts", "some", "before", "the"],
+        "correctOrder": ["Let's", "GRAB", "some", "snacks", "before", "the", "movie", "starts"],
+        "hint": "Think about taking something quickly"
+      },
+      {
+        "id": 8,
+        "targetWord": "browse",
+        "sentenceParts": ["I", "like", "to", "BROWSE", "in", "bookstores", "on", "weekends"],
+        "wordBank": ["like", "weekends", "BROWSE", "I", "bookstores", "to", "in", "on"],
+        "correctOrder": ["I", "like", "to", "BROWSE", "in", "bookstores", "on", "weekends"],
+        "hint": "Think about looking around casually"
+      },
+      {
+        "id": 9,
+        "targetWord": "amazing",
+        "sentenceParts": ["The", "view", "from", "the", "mountain", "was", "truly", "AMAZING"],
+        "wordBank": ["view", "mountain", "AMAZING", "The", "was", "from", "truly", "the"],
+        "correctOrder": ["The", "view", "from", "the", "mountain", "was", "truly", "AMAZING"],
+        "hint": "Think about something wonderful and surprising"
+      },
+      {
+        "id": 10,
+        "targetWord": "unique",
+        "sentenceParts": ["Each", "snowflake", "has", "a", "UNIQUE", "pattern"],
+        "wordBank": ["snowflake", "pattern", "UNIQUE", "Each", "a", "has"],
+        "correctOrder": ["Each", "snowflake", "has", "a", "UNIQUE", "pattern"],
+        "hint": "Think about something one of a kind"
+      }
+    ]
+  }
+}

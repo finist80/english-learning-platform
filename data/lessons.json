@@ -1,0 +1,19 @@
+{
+  "lessons": [
+    {
+      "id": "lesson1",
+      "folder": "Alice/lesson1",
+      "status": "active"
+    },
+    {
+      "id": "lesson2",
+      "folder": "Alice/lesson2",
+      "status": "active"
+    },
+    {
+      "id": "lesson3",
+      "folder": "Alice/lesson3",
+      "status": "coming-soon"
+    }
+  ]
+}

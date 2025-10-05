@@ -1,0 +1,25 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*~
+
+# Ignore editor files
+.vscode/
+*.swp
+*.swo
+
+# Ignore backup files
+*.bak
+*.backup
+
+# Ignore Word documents (source files)
+*.docx
+*.doc
+
+# Keep the rest for deployment

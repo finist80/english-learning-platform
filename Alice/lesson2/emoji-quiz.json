@@ -1,0 +1,202 @@
+{
+  "title": "Emoji Quiz",
+  "subtitle": "Guess the Amusement Park Word from the Emoji",
+  "type": "emoji-quiz",
+  "content": {
+    "instructions": "Study the emoji clue, guess the matching amusement park vocabulary word, then tap 'Show Answer' to check yourself before moving on.",
+    "questions": [
+      {
+        "emoji": "🚪",
+        "word": "enter 🚪",
+        "definition": "to go into a place",
+        "hint": "Think about stepping inside somewhere"
+      },
+      {
+        "emoji": "💓",
+        "word": "feel 💓",
+        "definition": "to experience an emotion",
+        "hint": "Consider noticing what your heart is doing"
+      },
+      {
+        "emoji": "😱",
+        "word": "scream 😱",
+        "definition": "to shout loudly",
+        "hint": "Imagine a roller coaster rider making noise"
+      },
+      {
+        "emoji": "👻",
+        "word": "terrify 👻",
+        "definition": "to make someone feel very scared",
+        "hint": "Picture the haunted house reaction"
+      },
+      {
+        "emoji": "🥶",
+        "word": "shake 🥶",
+        "definition": "to move because of fear or cold",
+        "hint": "After a spooky ride, what might your hands do?"
+      },
+      {
+        "emoji": "🌸",
+        "word": "gentle 🌸",
+        "definition": "soft and calm",
+        "hint": "Think of a slow carousel ride"
+      },
+      {
+        "emoji": "🔄",
+        "word": "spin 🔄",
+        "definition": "to turn around quickly",
+        "hint": "Imagine the teacup ride movement"
+      },
+      {
+        "emoji": "👀",
+        "word": "notice 👀",
+        "definition": "to see or become aware of",
+        "hint": "When you suddenly spot the prize booth"
+      },
+      {
+        "emoji": "🥎",
+        "word": "throw 🥎",
+        "definition": "to toss something through the air",
+        "hint": "Think about carnival games with balls"
+      },
+      {
+        "emoji": "🎉",
+        "word": "entertain 🎉",
+        "definition": "to provide fun and interest",
+        "hint": "Picture a show that keeps people laughing"
+      },
+      {
+        "emoji": "🌈",
+        "word": "hope 🌈",
+        "definition": "to wish for something",
+        "hint": "Before tossing the ring, what do you do inside?"
+      },
+      {
+        "emoji": "📣",
+        "word": "cheer 📣",
+        "definition": "to shout support",
+        "hint": "Crowds do this when a friend wins"
+      },
+      {
+        "emoji": "🎯",
+        "word": "aim 🎯",
+        "definition": "to point at a target",
+        "hint": "Line up the water gun with the bullseye"
+      },
+      {
+        "emoji": "🏆",
+        "word": "win 🏆",
+        "definition": "to get first place or a prize",
+        "hint": "What happens after perfect aim?"
+      },
+      {
+        "emoji": "🤝",
+        "word": "hand ",
+        "definition": "to give something to someone",
+        "hint": "Picture passing the prize to a friend"
+      },
+      {
+        "emoji": "🥤",
+        "word": "thirsty 🥤",
+        "definition": "needing water or drinks",
+        "hint": "After walking around in the sun"
+      },
+      {
+        "emoji": "🛒",
+        "word": "vendor ",
+        "definition": "a person who sells things",
+        "hint": "Who runs the snack stand?"
+      },
+      {
+        "emoji": "🤤🍰",
+        "word": "crave 😋🍰",
+        "definition": "to want something very much",
+        "hint": "How you feel staring at funnel cakes"
+      },
+      {
+        "emoji": "💧🪭",
+        "word": "refresh 💧",
+        "definition": "to make you feel better and cool",
+        "hint": "What an icy drink does on a hot day"
+      },
+      {
+        "emoji": "😌",
+        "word": "rest ",
+        "definition": "to take a break",
+        "hint": "After hours of rides, what do you need?"
+      },
+      {
+        "emoji": "💡",
+        "word": "suggest ",
+        "definition": "to give an idea",
+        "hint": "When you recommend the next attraction"
+      },
+      {
+        "emoji": "🎢",
+        "word": "thrill",
+        "definition": "to excite and scare",
+        "hint": "Describe the roller coaster rush"
+      },
+      {
+        "emoji": "🚫",
+        "word": "avoid",
+        "definition": "to stay away from",
+        "hint": "What you do if rides make you sick"
+      },
+      {
+        "emoji": "🧭",
+        "word": "explore 🧭",
+        "definition": "to discover new places",
+        "hint": "Wandering to find hidden attractions"
+      },
+      {
+        "emoji": "🤞",
+        "word": "promise 🤞",
+        "definition": "to say you will do something",
+        "hint": "What you tell a friend about riding together"
+      },
+      {
+        "emoji": "🧘‍♀️",
+        "word": "relax 🧘",
+        "definition": "to become calm and peaceful",
+        "hint": "Describe the Ferris wheel at sunset"
+      },
+      {
+        "emoji": "🌟",
+        "word": "stun ",
+        "definition": "to amaze with extreme beauty",
+        "hint": "How dazzling fireworks make you feel"
+      },
+      {
+        "emoji": "🌅",
+        "word": "set 🌅",
+        "definition": "to go down, like the sun",
+        "hint": "What the sun does at the end of the day"
+      },
+      {
+        "emoji": "💘",
+        "word": "romantic 💘",
+        "definition": "about love and feelings",
+        "hint": "Describe a sunset ride with someone special"
+      },
+      {
+        "emoji": "🛠️",
+        "word": "create 🛠️",
+        "definition": "to make something new",
+        "hint": "Think of building a fun plan together"
+      },
+      {
+        "emoji": "📸",
+        "word": "memories ",
+        "definition": "things you remember",
+        "hint": "What the selfie helps you keep"
+      },
+      {
+        "emoji": "📲⬆",
+        "word": "post 📲",
+        "definition": "to put online",
+        "hint": "What you do after snapping the selfie"
+      }
+    ]
+  }
+}
